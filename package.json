@@ -1,0 +1,16 @@
+{
+  "name": "lift-agenda",
+  "version": "1.0.0",
+  "description": "Application Agenda Lift — réservations avec Firebase et PWA",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'Rien à build — site statique'",
+    "start": "netlify dev",
+    "serve": "netlify dev"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
+
