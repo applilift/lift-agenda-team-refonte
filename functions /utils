@@ -1,0 +1,30 @@
+// /js/utils.js
+
+/**
+ * Formate une date en AAAA-MM-JJ HH:mm
+ * @param {Date|number|string} date
+ * @returns {string}
+ */
+export function formatDate(date) {
+  const d = new Date(date);
+  const yyyy = d.getFullYear();
+  const mm = String(d.getMonth() + 1).padStart(2, '0');
+  const dd = String(d.getDate()).padStart(2, '0');
+  const hh = String(d.getHours()).padStart(2, '0');
+  const min = String(d.getMinutes()).padStart(2, '0');
+  return `${yyyy}-${mm}-${dd} ${hh}:${min}`;
+}
+
+/**
+ * Affiche un message temporaire dans la console (pour debug)
+ */
+export function logInfo(message) {
+  console.log(`ℹ️ [LiftAgenda] ${message}`);
+}
+
+/**
+ * Vérifie si une chaîne est vide ou ne contient que des espaces
+ */
+export function isEmpty(str) {
+  return !str || str.trim().length === 0;
+}
